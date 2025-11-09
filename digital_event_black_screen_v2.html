@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فقرة توعوية</title>
+<style>
+  html,body{height:100%;margin:0;padding:0}
+  body{
+    background:#000;
+    color:#fff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Naskh Arabic", "Noto Sans Arabic", sans-serif;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+    box-sizing:border-box;
+  }
+  .wrap{
+    max-width:900px;
+    width:100%;
+    opacity:0;
+    transform:translateY(8px);
+    animation:fade 800ms ease-out 200ms forwards;
+  }
+  .title{
+    font-size:34px;
+    margin-bottom:16px;
+    font-weight:700;
+    line-height:1.4;
+  }
+  .subtitle{
+    font-size:22px;
+    opacity:0.9;
+    margin-bottom:25px;
+    line-height:1.5;
+  }
+  .credit{
+    font-size:16px;
+    opacity:0.8;
+    margin-top:30px;
+  }
+  @keyframes fade { to { opacity:1; transform:none } }
+  @media (max-width:520px){
+    .title{font-size:26px}
+    .subtitle{font-size:18px}
+  }
+
+  /* simple fingerprint-like circle with lines (CSS only) */
+  .fingerprint{
+    width:120px;
+    height:120px;
+    border:3px solid #fff;
+    border-radius:50%;
+    margin:0 auto 25px;
+    position:relative;
+    opacity:0.15;
+  }
+  .fingerprint::before, .fingerprint::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%, -50%);
+    border:3px solid #fff;
+    border-radius:50%;
+  }
+  .fingerprint::before{
+    width:80px; height:80px;
+  }
+  .fingerprint::after{
+    width:45px; height:45px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="fingerprint"></div>
+    <div class="title">العالم الرقمي ليس آمناً تماماً</div>
+    <div class="subtitle">
+      شاركونا في فقرة توعوية عن الجرائم الإلكترونية<br>
+      التعرف على أساليب الاحتيال وطرق الحماية
+    </div>
+    <div class="credit">من طالبات صف ثاني/٢</div>
+  </div>
+</body>
+</html>
